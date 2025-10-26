@@ -1,0 +1,199 @@
+/* Genel stil */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f9f4; /* açık yeşilimsi arka plan */
+    color: #333;
+}
+#anasayfa {
+    height: 650px;
+    background-image: url('img1.jpg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+#black{
+    height: 650px;
+    background-color: black;
+    opacity: 0.5;
+}
+#içerik{
+    position: absolute;
+    top: 50%;
+    left: 40%;
+    transform: translate(-50%,-50%);
+    color: white;
+    font-size: 20px;
+}
+/* Navigasyon */
+nav {
+    background-color: #2e7d32; /* koyu yeşil */
+    padding: 1rem;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #c8e6c9; /* açık yeşil hover */
+}
+
+/* Başlık */
+h2 {
+    text-align: center;
+    color: #1b5e20;
+    margin-top: 1rem;
+}
+
+/* Filtreleme bölümü */
+.search-section {
+    text-align:center ;
+    margin: 1rem 0;
+    display: flex;
+  align-items: center; /* Dikey ortalama */
+  gap: 10px;
+}
+
+.search-section select {
+    padding: 0.5rem;
+    font-size: 1rem;
+    border-radius: 6px;
+    border: 1px solid #a5d6a7;
+}
+
+/* Kitaplar grid */
+.kitaplar-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+    padding: 1rem;
+}
+
+/* Kitap kartı */
+.kitap-karti {
+    background-color: #ffffff;
+    border: 1px solid #c8e6c9;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(46, 125, 50, 0.2);
+    padding: 1rem;
+    transition: transform 0.2s;
+}
+
+.kitap-karti:hover {
+    transform: scale(1.03);
+}
+
+/* Kitap resmi */
+.kitap-karti img {
+    width: 100%;
+    height: auto;
+    display : block;
+    border-radius: 6px;
+}
+
+.resim-yok {
+    background-color: #e8f5e9;
+    color: #4caf50;
+    padding: 1rem;
+    text-align: center;
+    border-radius: 6px;
+}
+
+/* Kitap bilgileri */
+.kitap-bilgileri h3 {
+    margin: 0.5rem 0;
+    color: #388e3c;
+}
+
+.kitap-bilgileri p {
+    margin: 0.2rem 0;
+    font-size: 0.95rem;
+}
+
+/* Sayfalama */
+.pagination {
+    display: flex;
+    justify-content: center;
+    margin: 1.5rem 0;
+    gap: 0.5rem;
+}
+
+.pagination a {
+    padding: 0.5rem 0.75rem;
+    text-decoration: none;
+    border: 1px solid #81c784;
+    color: #2e7d32;
+    border-radius: 4px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.pagination a:hover {
+    background-color: #c8e6c9;
+    color: #1b5e20;
+}
+
+.pagination a.active {
+    background-color: #66bb6a;
+    color: white;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #2e7d32;
+    color: white;
+    margin-top: 2rem;
+}
+/* Tablo stil */
+.kitap-tablosu {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    font-size: 14px;
+}
+
+    .kitap-tablosu th, .kitap-tablosu td {
+        border: 1px solid #ddd;
+        padding: 10px;
+        text-align: left;
+    }
+
+    .kitap-tablosu th {
+        background-color: #218542;
+        color: white;
+        position: sticky;
+        top: 0;
+    }
+
+    .kitap-tablosu tr:nth-child(even) {
+        background-color: #f9f9f9;
+    }
+
+    .kitap-tablosu tr:hover {
+        background-color: #f1f1f1;
+    }
+
+    .kitap-tablosu input[type="text"],
+    .kitap-tablosu input[type="number"] {
+        width: 95%;
+        padding: 6px;
+        border: 1px solid #ddd;
+        border-radius: 4px;
+    }
+
+    .kitap-tablosu img {
+        max-width: 50px;
+        max-height: 70px;
+        display: block;
+        margin: 0 auto;
+    }
